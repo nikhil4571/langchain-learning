@@ -1,0 +1,9 @@
+
+Human: Hi, I need help with my order.
+AI: Hello! I'd be happy to help you with your order.
+
+Human: My order ID is 12345.
+AI: Thank you. What issue are you facing with order 12345?
+
+Human: I have not received my order yet.
+AI: I apologize for the delay. Let me help you check its status.
