@@ -1,6 +1,8 @@
-
+# Core LangChain
 langchain
 langchain-core
+langchain-community
+langchain-text-splitters
 
 # OpenAI Integration
 langchain-openai
@@ -11,12 +13,20 @@ langchain-anthropic
 
 # Google Gemini Integration
 langchain-google-genai
-google-generativeai
 
 # Hugging Face Integration
 langchain-huggingface
 transformers
 huggingface-hub
+sentence-transformers
+
+# Ollama Integration
+langchain-ollama
+
+# Vector Databases
+faiss-cpu
+chromadb
+langchain-chroma
 
 # Environment Variables
 python-dotenv
@@ -24,3 +34,6 @@ python-dotenv
 # Machine Learning Utilities
 numpy
 scikit-learn
+
+# Data Validation
+pydantic
